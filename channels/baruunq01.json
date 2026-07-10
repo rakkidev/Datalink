@@ -1,1 +1,9 @@
-
+{
+  "1": {
+    "reportFormat": "json",
+    "streams": [
+      { "streamId": 1, "aggregator": "median" }
+    ],
+    "opts": {}
+  }
+}
